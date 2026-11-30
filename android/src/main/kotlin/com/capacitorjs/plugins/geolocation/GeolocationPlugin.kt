@@ -122,6 +122,7 @@ class GeolocationPlugin : Plugin() {
 
     override fun handleOnDestroy() {
         super.handleOnDestroy()
+        IONGLOCLocationButtonRegistry.unregister(controller)
         coroutineScope.cancel()
         nativeIslandsController.dispose()
     }
