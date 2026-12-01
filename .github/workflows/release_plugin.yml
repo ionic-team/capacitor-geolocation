@@ -35,7 +35,7 @@ jobs:
     runs-on: 'ubuntu-latest'
     timeout-minutes: 30
     steps:
-      - uses: ionic-team/capacitor-actions/release-plugin-npm@v1.0.0
+      - uses: ionic-team/capacitor-actions/publish-plugin-npm@v1.0.0
         with:
           working-directory: .
           gh-token: ${{ github.token }}
