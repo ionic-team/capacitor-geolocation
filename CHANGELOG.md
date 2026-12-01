@@ -1,3 +1,5 @@
+# Changelog
+
 ## [9.0.0](https://github.com/ionic-team/capacitor-geolocation/compare/v8.2.6...v9.0.0) (2026-12-01)
 
 
@@ -7,7 +9,13 @@
 
 ### Features
 
+* Android location button and getLocationButtonState() ([#122](https://github.com/ionic-team/capacitor-geolocation/issues/122)) ([37488fd](https://github.com/ionic-team/capacitor-geolocation/commit/37488fd7a3841e4f4b478c36033b1846180d7d47))
 * support Capacitor 9 ([#126](https://github.com/ionic-team/capacitor-geolocation/issues/126)) ([05154e1](https://github.com/ionic-team/capacitor-geolocation/commit/05154e1cdec8323980bba2b7142047b55ef46517))
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#117](https://github.com/ionic-team/capacitor-geolocation/issues/117)) ([b91d207](https://github.com/ionic-team/capacitor-geolocation/commit/b91d207a27f1fa43a4effb80e58f9ec3c63649ba))
+* native android publishing compatibility with Gradle 9 / AGP 9 ([#109](https://github.com/ionic-team/capacitor-geolocation/issues/109)) ([ea8322d](https://github.com/ionic-team/capacitor-geolocation/commit/ea8322da0a4f2f212e3676efa7bb1d3bb26feb4b))
 
 ## [8.2.6](https://github.com/ionic-team/capacitor-geolocation/compare/v8.2.5...v8.2.6) (2026-11-27)
 
