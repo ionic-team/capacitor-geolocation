@@ -68,3 +68,9 @@ captures
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild
+
+/factory/jobs/
+/.worktrees/
+
+# The Android template ignores every `bin` folder; the factory's scripts live in factory/bin.
+!/factory/bin/
