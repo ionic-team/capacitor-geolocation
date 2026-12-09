@@ -61,7 +61,12 @@ printf %"s\n" "The latest published Android library version of Capacitor Core is
 # Determine Capacitor Version to use as gradle dependency.
 STABLE_PART=$(echo "$CAPACITOR_PUBLISHED_VERSION" | cut -d'-' -f1)
 IFS='.' read -r MAJOR MINOR PATCH <<< "$STABLE_PART"
-if [[ "$CAPACITOR_PUBLISHED_VERSION" == *"-"* ]]; then
+# Plugin branches for an older Capacitor major (e.g. 8.x) must depend on that major,
+# not on the latest published one. The major is taken from the plugin's own package.json.
+PLUGIN_CAP_MAJOR=$(sed -n 's/.*"@capacitor\/core": *"[^0-9]*\([0-9][0-9]*\)\..*/\1/p' package.json | head -1)
+if [[ -n "$PLUGIN_CAP_MAJOR" && "$PLUGIN_CAP_MAJOR" != "$MAJOR" ]]; then
+  CAPACITOR_VERSION="[$PLUGIN_CAP_MAJOR.0,$((PLUGIN_CAP_MAJOR + 1)).0)"
+elif [[ "$CAPACITOR_PUBLISHED_VERSION" == *"-"* ]]; then
   # prerelease - go one major lower (latest stable major), but also allow next upcoming major
   PREV_MAJOR=$((MAJOR - 1))
   NEXT_MAJOR=$((MAJOR + 1))
