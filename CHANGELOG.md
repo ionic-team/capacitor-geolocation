@@ -1,5 +1,13 @@
 # Changelog
 
+## [9.0.1](https://github.com/ionic-team/capacitor-geolocation/compare/v9.0.0...v9.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* bump iongeolocation-android to 4.1.2 and @capacitor/native-islands to 2.1.2 ([#132](https://github.com/ionic-team/capacitor-geolocation/issues/132)) ([32a4640](https://github.com/ionic-team/capacitor-geolocation/commit/32a4640b21ec110832561b85f2c9998209a9bbb6))
+* lazy-load the location button so it stays out of the initial bundle ([#138](https://github.com/ionic-team/capacitor-geolocation/issues/138)) ([284c421](https://github.com/ionic-team/capacitor-geolocation/commit/284c421c4c005a1abef24882449a08df279d6c28))
+
 ## [9.0.0](https://github.com/ionic-team/capacitor-geolocation/compare/v8.2.6...v9.0.0) (2026-12-01)
 
 
