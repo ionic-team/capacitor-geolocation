@@ -1,3 +1,10 @@
+## [8.2.7](https://github.com/ionic-team/capacitor-geolocation/compare/v8.2.6...v8.2.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* new blank 8.x release ([2cd4390](https://github.com/ionic-team/capacitor-geolocation/commit/2cd43909f6512a65c8adf4c21991917ec53b6f0e))
+
 ## [8.2.6](https://github.com/ionic-team/capacitor-geolocation/compare/v8.2.5...v8.2.6) (2026-11-27)
 
 
